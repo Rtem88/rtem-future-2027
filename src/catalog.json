@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Grail",
+    "url": "https://grail-app.com/",
+    "awardUrl": "https://www.awwwards.com/sites/grail",
+    "credit": "denormalized",
+    "award": "Site of the Day - Nov 4, 2026",
+    "tags": [
+      "Games & Entertainment",
+      "Mobile & Apps",
+      "Promotional",
+      "Scrolling",
+      "Single page",
+      "Storytelling",
+      "3D",
+      "Filters and Effects",
+      "Footer Design",
+      "WebGL",
+      "Matter.js",
+      "Blender"
+    ]
+  },
+  {
+    "name": "Yogi Suria — One Thread",
+    "url": "https://ysuriadesign.co/",
+    "awardUrl": "https://www.awwwards.com/sites/yogi-suria-one-thread",
+    "credit": "void-over-sentry",
+    "award": "Site of the Day - Dec 14, 2026",
+    "tags": [
+      "Design Agencies",
+      "Web & Interactive",
+      "Experimental",
+      "Portfolio",
+      "Scrolling",
+      "Sound-Audio",
+      "Storytelling",
+      "3D",
+      "Interaction Design",
+      "WebGL",
+      "Three.js",
+      "GLSL"
+    ]
+  },
+  {
+    "name": "21 Hours on the Moon",
+    "url": "https://www.21hrs.space/",
+    "awardUrl": "https://www.awwwards.com/sites/21-hrs-on-the-moon",
+    "credit": "Studio 28K, Set Snail",
+    "award": "Site of the Day - Jul 10, 2026",
+    "tags": [
+      "Culture & Education",
+      "Photography",
+      "Experimental",
+      "Photographic",
+      "Sound-Audio",
+      "Storytelling",
+      "3D",
+      "WebGL",
+      "Figma"
+    ]
+  },
+  {
+    "name": "Son Daven",
+    "url": "https://sondaven.com/",
+    "awardUrl": "https://www.awwwards.com/sites/son-daven",
+    "credit": "The First The Last, Maksym Stepenko, Ivan Chopei",
+    "award": "Site of the Day - Jun 5, 2026",
+    "tags": [
+      "E-Commerce",
+      "Food & Drink",
+      "Hotel / Restaurant",
+      "Animation",
+      "Scrolling",
+      "Storytelling",
+      "UI design",
+      "Microinteractions",
+      "WebGL",
+      "GSAP",
+      "Webflow"
+    ]
+  },
+  {
+    "name": "iyO",
+    "url": "https://iyo.ai/",
+    "awardUrl": "https://www.awwwards.com/sites/iyo",
+    "credit": "Matteo Donini, Federico, Enrico Deiana",
+    "award": "Site of the Day - Apr 2, 2026",
+    "tags": [
+      "E-Commerce",
+      "Technology",
+      "Web & Interactive",
+      "Infinite Scroll",
+      "Unusual Navigation",
+      "Sound-Audio",
+      "3D",
+      "Interaction Design",
+      "UI design",
+      "WebGL",
+      "Three.js",
+      "Webflow",
+      "Storesynk"
+    ]
+  },
+  {
+    "name": "Radian",
+    "url": "https://www.rideradian.com/",
+    "awardUrl": "https://www.awwwards.com/sites/radian",
+    "credit": "UNCOMMON, Kevin Masselink, Ravi Klaassens, Sander Rohrink",
+    "award": "Site of the Day - Jul 4, 2026",
+    "tags": [
+      "E-Commerce",
+      "Sports",
+      "Startups",
+      "Animation",
+      "Scrolling",
+      "Video",
+      "Interaction Design",
+      "Header Design",
+      "Project Page",
+      "GSAP",
+      "BARBA.js",
+      "Webflow"
+    ]
+  },
+  {
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com/",
+    "awardUrl": "https://www.awwwards.com/sites/brunos-portfolio",
+    "credit": "Bruno Simon",
+    "award": "Site of the Day - Jan 21, 2026",
+    "tags": [
+      "Games & Entertainment",
+      "Web & Interactive",
+      "3D",
+      "WebGL",
+      "GSAP",
+      "Three.js"
+    ]
+  },
+  {
+    "name": "Floema",
+    "url": "https://floema.com/en",
+    "awardUrl": "https://www.awwwards.com/sites/floema",
+    "credit": "Bürocratik",
+    "award": "Site of the Day - May 13, 2026",
+    "tags": [
+      "Business & Corporate",
+      "E-Commerce",
+      "Promotional",
+      "Photographic",
+      "Storytelling",
+      "3D",
+      "Header Design",
+      "WebGL",
+      "GSAP",
+      "Nuxt.js"
+    ]
+  },
+  {
+    "name": "booleanSequence",
+    "url": "https://booleansequence.niceunderground.xyz/",
+    "awardUrl": "https://www.awwwards.com/sites/booleansequence",
+    "credit": "niceunderground",
+    "award": "Site of the Day - Dec 18, 2026",
+    "tags": [
+      "Art & Illustration",
+      "Web & Interactive",
+      "Experimental",
+      "Animation",
+      "Minimal",
+      "Single page",
+      "Typography",
+      "Microinteractions",
+      "Project Page",
+      "HTML5",
+      "GSAP",
+      "Canvas API"
+    ]
+  },
+  {
+    "name": "ASTRODITHER",
+    "url": "https://astrodither.robertborghesi.is/",
+    "awardUrl": "https://www.awwwards.com/sites/astrodither",
+    "credit": "Robert Borghesi",
+    "award": "Site of the Day - May 5, 2026",
+    "tags": [
+      "Technology",
+      "Web & Interactive",
+      "Experimental",
+      "Animation",
+      "Colorful",
+      "Fullscreen",
+      "Single page",
+      "3D",
+      "Filters and Effects",
+      "WebGL",
+      "Three.js",
+      "Astro"
+    ]
+  },
+  {
+    "name": "Shader Development Studio",
+    "url": "https://www.shader.se/",
+    "awardUrl": "https://www.awwwards.com/sites/shader-development-studio",
+    "credit": "Shader Development Studio, Andreas Antonsson",
+    "award": "Site of the Day - Apr 20, 2026",
+    "tags": [
+      "Business & Corporate",
+      "Web & Interactive",
+      "Experimental",
+      "Portfolio",
+      "Retro",
+      "Storytelling",
+      "3D",
+      "404 pages",
+      "next.js",
+      "WebGL",
+      "Three.js",
+      "React"
+    ]
+  },
+  {
+    "name": "Oryzo AI",
+    "url": "https://oryzo.ai/",
+    "awardUrl": "https://www.awwwards.com/sites/oryzo-ai",
+    "credit": "Lusion",
+    "award": "Site of the Day - Apr 13, 2026",
+    "tags": [
+      "Art & Illustration",
+      "Design Agencies",
+      "Web & Interactive",
+      "Transitions",
+      "Storytelling",
+      "3D",
+      "Filters and Effects",
+      "WebGL",
+      "GSAP",
+      "Three.js"
+    ]
+  },
+  {
+    "name": "Exat Typeface",
+    "url": "https://exat.hottype.co/",
+    "awardUrl": "https://www.awwwards.com/sites/exat-typeface",
+    "credit": "Studio Size, RISE2 Studio",
+    "award": "Site of the Day - Apr 3, 2025",
+    "tags": [
+      "Design Agencies",
+      "Promotional",
+      "Experimental",
+      "Animation",
+      "Typography",
+      "Web Fonts",
+      "Illustration",
+      "Gestures / Interaction"
+    ]
+  },
+  {
+    "name": "Chande Bootcamp 2026",
+    "url": "https://chandebootcamp.com/",
+    "awardUrl": "https://www.awwwards.com/sites/chande-bootcamp-2026",
+    "credit": "Kaixa, Phap, Lumen Studio",
+    "award": "Site of the Day - Nov 30, 2026",
+    "tags": [
+      "Art & Illustration",
+      "Events",
+      "Web & Interactive",
+      "Colorful",
+      "Fullscreen",
+      "Illustration",
+      "Gallery",
+      "Header Design",
+      "Footer Design",
+      "WebGL"
+    ]
+  },
+  {
+    "name": "MONOLOG",
+    "url": "https://bymonolog.com/",
+    "awardUrl": "https://www.awwwards.com/sites/monolog",
+    "credit": "Huy Nguyen, MONOLOG",
+    "award": "Site of the Day - Jul 6, 2026",
+    "tags": [
+      "Design Agencies",
+      "Clean",
+      "Flat Design",
+      "Typography",
+      "GSAP",
+      "Three.js",
+      "Webflow"
+    ]
+  },
+  {
+    "name": "Fine Acts",
+    "url": "https://fineacts.co/",
+    "awardUrl": "https://www.awwwards.com/sites/fine-acts",
+    "credit": "HOLOGRAPHIK",
+    "award": "Site of the Day - Dec 13, 2026",
+    "tags": [
+      "Art & Illustration",
+      "Culture & Education",
+      "Social responsibility",
+      "Colorful",
+      "Graphic design",
+      "Portfolio",
+      "Wordpress",
+      "After Effects",
+      "Figma"
+    ]
+  },
+  {
+    "name": "Agrumea Farm",
+    "url": "https://www.agrumeafarm.it/en",
+    "awardUrl": "https://www.awwwards.com/sites/agrumea-farm",
+    "credit": "Studio K95",
+    "award": "Site of the Day - Nov 5, 2026",
+    "tags": [
+      "Food & Drink",
+      "Promotional",
+      "Animation",
+      "Navigation Menu",
+      "Typography",
+      "3D",
+      "Interaction Design",
+      "Header Design",
+      "GSAP",
+      "Three.js",
+      "Nuxt.js"
+    ]
+  },
+  {
+    "name": "House of Honey",
+    "url": "https://www.houseofhoney.com/",
+    "awardUrl": "https://www.awwwards.com/sites/house-of-honey-1",
+    "credit": "Edoardo Lunardi, Eva Landaluce",
+    "award": "Site of the Day - Jul 14, 2026",
+    "tags": [
+      "Architecture",
+      "Culture & Education",
+      "Luxury",
+      "Minimal",
+      "Portfolio",
+      "Typography",
+      "Copy design",
+      "Interaction Design",
+      "Microinteractions",
+      "Motion",
+      "Next.js",
+      "Sanity"
+    ]
+  },
+  {
+    "name": "Unbelievably Crap",
+    "url": "https://www.unbelievablycrap.com/",
+    "awardUrl": "https://www.awwwards.com/sites/unbelievably-crap",
+    "credit": "Liubomyr Ulytskyi",
+    "award": "Site of the Day - Oct 29, 2026",
+    "tags": [
+      "Web & Interactive",
+      "Photography",
+      "Experimental",
+      "Clean",
+      "Storytelling",
+      "Filters and Effects",
+      "Interaction Design",
+      "UI design",
+      "Footer Design",
+      "WebGL",
+      "Three.js",
+      "BARBA.js"
+    ]
+  },
+  {
+    "name": "Shopify — The Renaissance Edition",
+    "url": "https://www.shopify.com/editions/winter2026",
+    "awardUrl": "https://www.awwwards.com/sites/the-renaissance-edition",
+    "credit": "Shopify Design, Arnaud Tanielian, Anton Kolisnyk, nikki-stephens, Damien Mortini, Andy Thelander",
+    "award": "Site of the Day - Feb 9, 2026",
+    "tags": [
+      "E-Commerce",
+      "Technology",
+      "Web & Interactive",
+      "Animation",
+      "Parallax",
+      "Transitions",
+      "3D",
+      "Gestures / Interaction",
+      "Interaction Design",
+      "WebGL",
+      "Shopify",
+      "Blender"
+    ]
+  }
+]
